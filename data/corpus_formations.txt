@@ -1,0 +1,89 @@
+FORMATION 1 : Master Data Science & Intelligence Artificielle 
+Durée : 2 ans 
+Prérequis : Licence en informatique, maths ou statistiques ; bon niveau Python 
+Contenu : Machine learning, deep learning, NLP , vision par ordinateur, MLOps 
+Débouchés : Data scientist, ML engineer, AI researcher
+
+FORMATION 2 : Bachelor Data Science – parcours data analyst 
+Durée : 3 ans 
+Prérequis : Bac S ou STI2D, intérêt pour les données 
+Contenu : SQL, Python, pandas, dataviz, statistiques descriptives 
+Débouchés : Data analyst, business intelligence analyst
+
+FORMATION 3 : Master Big Data & Cloud Computing 
+Durée : 2 ans 
+Prérequis : Licence informatique, bases de données, Linux 
+Contenu : Hadoop, Spark, AWS/Azure, Kubernetes, streaming data 
+Débouchés : Data engineer, cloud architect, big data developer
+
+FORMATION 4 : Licence Pro Big Data (alternance) 
+Durée : 1 an (après BTS/DUT) 
+Prérequis : DUT informatique, BTS SIO 
+Contenu : NoSQL, ETL, Docker, gestion de clusters 
+Débouchés : Administrateur big data, data ops
+
+FORMATION 5 : Cycle ingénieur en Intelligence Artificielle 
+Durée : 3 ans (post-prépa) 
+Prérequis : Classes préparatoires scientifiques, programmation 
+Contenu : Apprentissage par renforcement, IA éthique, robotique 
+Débouchés : Ingénieur R&D, consultant IA
+
+FORMATION 6 : Master en Informatique – parcours Génie logiciel 
+Durée : 2 ans 
+Prérequis : Licence informatique, algorithmique 
+Contenu : DevOps, architectures logicielles, tests, gestion de projet agile 
+Débouchés : Développeur senior, lead tech, chef de projet technique
+
+FORMATION 7 : Bachelor Systèmes & Réseaux 
+Durée : 3 ans 
+Prérequis : Bac techno ou général, intérêt pour les réseaux 
+Contenu : administration Linux/Windows, virtualisation, sécurité réseau 
+Débouchés : Administrateur systèmes et réseaux, technicien supérieur
+
+FORMATION 8 : BTS Services Informatiques aux Organisations (SIO) 
+Durée : 2 ans 
+Prérequis : Bac général ou techno 
+Contenu : développement (Java, PHP), bases de données, cybersécurité 
+Débouchés : Développeur junior, technicien support, assistant en infrastructure
+
+FORMATION 9 : Licence professionnelle Cybersécurité 
+Durée : 1 an (après BTS/DUT) 
+Prérequis : BTS SIO, DUT info, connaissances réseau 
+Contenu : pentesting, pare-feu, cryptographie, audit sécurité 
+Débouchés : Analyste SOC, pentester junior, RSSI adjoint
+
+FORMATION 10 : Master en Gestion – parcours Finance et Data Analytics 
+Durée : 2 ans 
+Prérequis : Licence éco-gestion, bon niveau maths 
+Contenu : finance de marché, gestion de portefeuille, data analytics financière 
+Débouchés : Data analyst finance, risk manager, contrôleur de gestion
+
+FORMATION 11 : Bachelor Management & Marketing Digital 
+Durée : 3 ans 
+Prérequis : Bac ES, STMG, intérêt pour le commerce et le web 
+Contenu : stratégie digitale, SEO/SEA, e-commerce, CRM 
+Débouchés : Chef de projet digital, community manager, chargé de marketing
+
+FORMATION 12 : Master Contrôle de Gestion & Business Intelligence 
+Durée : 2 ans 
+Prérequis : Licence gestion ou économie, maîtrise d'Excel 
+Contenu : tableaux de bord, Power BI, SAP , gestion budgétaire 
+Débouchés : Contrôleur de gestion, business analyst
+
+FORMATION 13 : Licence Miage (Méthodes Informatiques Appliquées à la Gestion) 
+Durée : 3 ans 
+Prérequis : Bac S ou ES (option maths), intérêt gestion/informatique 
+Contenu : bases de données, analyse financière, modélisation, ERP 
+Débouchés : Chef de projet MOA, consultant ERP , analyste fonctionnel
+
+FORMATION 14 : Master Cloud Computing & Virtualisation 
+Durée : 2 ans 
+Prérequis : Licence informatique, bases réseaux 
+Contenu : OpenStack, VMware, AWS, orchestration (Terraform/Ansible) 
+Débouchés : Cloud engineer, DevOps, architecte cloud
+
+FORMATION 15 : MBA Data Management & Big Data Strategy 
+Durée : 1 an (post-Master) 
+Prérequis : Master (info, gestion, maths), expérience souhaitée 
+Contenu : gouvernance des données, data lake, stratégie big data 
+Débouchés : Data manager, chief data officer (CDO), consultant stratégie data

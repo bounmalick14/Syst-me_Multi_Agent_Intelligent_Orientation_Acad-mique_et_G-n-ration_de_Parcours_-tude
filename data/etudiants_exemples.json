@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nom": "Malick DIALLO",
+    "parcours_actuel": "Terminale générale (spécialités Maths et NSI)",
+    "centres_interet": ["programmation", "intelligence artificielle", "jeux vidéo"],
+    "competences": ["Python débutant", "logique algorithmique"],
+    "objectif": "Travailler dans l'IA ou la data science"
+  },
+  {
+    "id": 2,
+    "nom": "Sara Retal",
+    "parcours_actuel": "BTS SIO (2e année)",
+    "centres_interet": ["réseaux", "sécurité", "cloud"],
+    "competences": ["administration Linux", "virtualisation"],
+    "objectif": "Devenir cloud architect ou DevOps"
+  },
+  {
+    "id": 3,
+    "nom": "Djenabou bah",
+    "parcours_actuel": "Licence 2 gestion",
+    "centres_interet": ["marketing digital", "analyse de données", "e-commerce"],
+    "competences": ["Excel avancé", "création de sites web basique"],
+    "objectif": "Manager dans le marketing digital ou data analyst"
+  },
+  {
+    "id": 4,
+    "nom": "Mohamed youssfi",
+    "parcours_actuel": "Terminale STMG (option SIG)",
+    "centres_interet": ["finances", "big data", "business intelligence"],
+    "competences": ["bases de comptabilité", "gestion de projet"],
+    "objectif": "Contrôleur de gestion ou consultant BI"
+  },
+  {
+    "id": 5,
+    "nom": "Mohamed Mestari",
+    "parcours_actuel": "Licence 3 informatique",
+    "centres_interet": ["cybersécurité", "réseaux", "cloud"],
+    "competences": ["Python", "bash", "cryptographie"],
+    "objectif": "Travailler en pentesting ou SOC"
+  }
+]

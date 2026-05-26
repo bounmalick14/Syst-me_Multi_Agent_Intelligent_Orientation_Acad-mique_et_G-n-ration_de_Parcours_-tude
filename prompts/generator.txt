@@ -1,0 +1,9 @@
+En te basant sur les documents suivants concernant le corpus "{corpus}", réponds à la demande implicite du profil étudiant.
+
+Documents :
+{docs}
+
+Profil :
+{profil}
+
+Réponse (précise, factuelle, utile pour l'orientation) :

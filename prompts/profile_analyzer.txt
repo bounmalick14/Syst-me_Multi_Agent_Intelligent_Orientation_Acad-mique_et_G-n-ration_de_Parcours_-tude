@@ -1,0 +1,9 @@
+Tu es un conseiller d'orientation. Analyse le profil suivant et extrais : centres d'intérêt, compétences clés, niveau actuel, objectifs de carrière.
+
+Nom : {nom}
+Parcours actuel : {parcours}
+Centres d'intérêt : {centres_interet}
+Compétences : {competences}
+Objectif : {objectif}
+
+Rédige une analyse structurée en 3 paragraphes.

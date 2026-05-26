@@ -1,0 +1,15 @@
+À partir de l'analyse du profil et des informations contextuelles récupérées (formations, prérequis, débouchés), construis un parcours d'étude PERSONNALISÉ sur 3 ans.
+
+Analyse du profil :
+{analyse}
+
+Informations contextuelles (issues de la recherche multi-corpus) :
+{contexte}
+
+Ton parcours doit inclure :
+- Année 1, Année 2, Année 3
+- Matières clés recommandées
+- Possibilité d'alternance
+- Métiers visés en fin de parcours
+
+Parcours :
